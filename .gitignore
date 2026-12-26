@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+_e2e_artifacts/
+.venv/
+venv/
